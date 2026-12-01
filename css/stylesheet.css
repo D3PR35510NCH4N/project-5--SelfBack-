@@ -1,0 +1,49 @@
+body{
+    margin: 0%;
+    height: 100%;
+    display: grid;
+    grid-template-areas:
+    "header"
+    "hero"
+    "main"
+    "footer"
+    ;
+
+    grid-template-columns: 1fr;
+    grid-template-rows: 3fr;
+    gap: 0px;
+
+    background-color: #FFFFFF;
+}
+
+
+.header{
+    grid-area: header;
+    background-color: #d9d9d9;
+    color: #2B2B2B;
+}
+
+.hero{
+    grid-area: hero;
+    background-color: #d6a0a0;
+    color: #2B2B2B;
+}
+
+.main{
+    grid-area: main;
+    min-height: 100vh;
+    background-color: #FFFFFF;
+    color: #2B2B2B;
+}
+
+.footer{
+    grid-area: footer;
+    background-color: #333C59;
+    color: #FFFFFF;
+
+}
+
+
+section{
+    background-color: #F0F0F0;
+}
