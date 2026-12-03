@@ -269,16 +269,43 @@ border-radius: 5px;
 .what-you-get h2{
 text-align: center;
 
+
 }
+.container-what-you-get h6{
+    text-align: center;
+    margin-bottom: 0;
+    
+}
+
 .what-you-get p{
     text-align: center;
 margin-left: 10em;
 margin-right: 10em;
 }
+.what-you-get h5{
+position: relative;
+    text-align: left;
+margin-left: 13%;
+    margin-top: -80px;
+font-size: 12px;
+}
 
+.what-you-get-text p{
+    text-align: left;
+    font-size: 10px;
+    margin-left: 0px;
+}
+
+
+
+.what-you-get-img{
+
+    margin-left: 1em;
+}
 
 .container-what-you-get {
   display: flex;
+ flex: 1;
  
 }
 
@@ -290,15 +317,12 @@ margin-right: 10em;
   font-size: 24px;
 }
 .container-what-you-get img{
+    position: relative;
     width: 100%;
     height: auto;
     margin-top: 0;
     margin-bottom: 0;
     padding: 0;
-}
-.container-what-you-get h6{
-    text-align: center;
-    margin-bottom: 0;
 }
 
 
