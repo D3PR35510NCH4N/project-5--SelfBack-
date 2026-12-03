@@ -93,36 +93,38 @@ ul li a:hover {
     color: #2B2B2B;
     margin-top: -35px;
 }
-.hero img{
+
+.hero .hero-img{
     object-fit: cover;
-    height: auto;
-    width: 100%;
+    min-height: auto;
+    min-width: 100%;
+    /* position: relative; */
 }
 
 .overlay img{
     position: absolute;
     top: 9px;
-    bottom: o;
+    bottom: 0px;
     height: 392px;
     width: 45%;
     opacity: 70%;
 }
 
 .overlay-right img{
-     position: absolute;
+    position: absolute;
     top: 9px;
-    bottom: o;
+    bottom: 0px;
     height: 385px;
     width: 45%;
     opacity: 70%;
-    justify-self: right;
+    justify-items: right;
 }
 .text-hero{
     position: absolute;
     top: 2em;
-      margin: 3em;
-     width: 35%; 
-     justify-self: left;
+    margin: 3em;
+    max-width: 35%; 
+    justify-self: left;
 }
 
 
@@ -170,14 +172,6 @@ font-family: roboto ;
 }
 
 
-.footer{
-    grid-area: footer;
-    background-color: #333C59;
-    color: #FFFFFF;
-
-}
-
-
 
 
 
@@ -212,15 +206,14 @@ section{
     padding: 2em;
 }
 
-img{
+.main-content img{
     height: 20em;
     width: auto;
-   
    display: block;
    margin: auto;
     margin-top: 2em;
-
 }
+
 .read-more{
 background-color: #2F80ED;
 padding: 10px;
@@ -334,24 +327,27 @@ font-size: 12px;
 
 
 
+
+
+
+
+
+.footer{
+    grid-area: footer;
+    background-color: #333C59;
+    color: #FFFFFF;
+
+}
+
+
+
 /* --- Footer content --- */
-
-
-/* --- Footer page links --- */
-
-
-/* --- Footer download links */
-
-
-
-
-
 .footer-content {
     display: grid;
     grid-template-areas:
     "footer-social-media footer-links footer-downloads"
     ;
-    grid-template-columns: 1fr 2fr 2fr;
+    grid-template-columns: 1fr 1fr 1fr;
     
     padding: 97px 71px 86px 71px;
     max-width: 100vw;
@@ -360,7 +356,7 @@ font-size: 12px;
 .footer-social-media {
     grid-area: footer-social-media;
     justify-content: space-between;
-    margin-top: 82px;
+    margin-top: 4.6em;
 }
 
 .footer-social-media img {
@@ -369,10 +365,12 @@ font-size: 12px;
     justify-content: space-between;
 }
 
+/* --- Footer page links --- */
 .footer-links {
     grid-area: footer-social-media;
 }
 
+/* --- Footer download links */
 .footer-downloads {
     text-align: center;
     justify-self: right;
