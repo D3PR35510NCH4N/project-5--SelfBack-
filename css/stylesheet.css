@@ -108,11 +108,32 @@ ul li a:hover {
     opacity: 70%;
 }
 
+.overlay-right img{
+     position: absolute;
+    top: 9px;
+    bottom: o;
+    height: 385px;
+    width: 45%;
+    opacity: 70%;
+    justify-self: right;
+}
 .text-hero{
     position: absolute;
-    top: 5em;
+    top: 2em;
       margin: 3em;
      width: 35%; 
+     justify-self: left;
+}
+
+
+
+
+.text-hero-right{
+    position: absolute;
+    top: 9px;
+      margin: 3em;
+     width: 35%; 
+     justify-self: right;
 }
 
 .get-started{
@@ -121,6 +142,19 @@ padding: 10px;
 font-size: 15px;
 display: block;
 justify-self: left;
+margin-top: 8em;;
+color:#FFFFFF;
+border: none;
+border-radius: 5px;
+font-family: roboto ;
+}
+
+.get-started-right{
+    background-color: #2F80ED;
+padding: 10px;
+font-size: 15px;
+display: block;
+justify-self: right;
 margin-top: 4em;;
 color:#FFFFFF;
 border: none;
@@ -205,6 +239,69 @@ border-radius: 5px;
     padding: 25px;
     /* gap: 200px; */
 }
+
+
+/* customer side */
+.recognized img{
+     height: 7em;
+    width: auto;
+   
+   display: block;
+   margin: auto;
+    margin-top: 2em;
+}
+
+.recognized h2{
+    text-align: center;
+    margin-left: 8em;
+    margin-right: 8em;
+}
+
+.recognized p{
+    text-align: center;
+    margin-bottom: 4em;
+    margin-left: 15em;
+    margin-right: 15em;
+}
+
+
+
+.what-you-get h2{
+text-align: center;
+
+}
+.what-you-get p{
+    text-align: center;
+margin-left: 10em;
+margin-right: 10em;
+}
+
+
+.container-what-you-get {
+  display: flex;
+ 
+}
+
+.container-what-you-get div {
+
+  margin-left: 2em;
+  margin-right: 2em;
+  padding: 0em;
+  font-size: 24px;
+}
+.container-what-you-get img{
+    width: 100%;
+    height: auto;
+    margin-top: 0;
+    margin-bottom: 0;
+    padding: 0;
+}
+.container-what-you-get h6{
+    text-align: center;
+    margin-bottom: 0;
+}
+
+
 
 
 
