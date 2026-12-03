@@ -205,3 +205,63 @@ border-radius: 5px;
     padding: 25px;
     /* gap: 200px; */
 }
+
+
+
+
+
+
+
+
+/* --- Footer content --- */
+
+
+/* --- Footer page links --- */
+
+
+/* --- Footer download links */
+
+
+
+
+
+.footer-content {
+    display: grid;
+    grid-template-areas:
+    "footer-social-media footer-links footer-downloads"
+    ;
+    grid-template-columns: 1fr 2fr 2fr;
+    
+    padding: 97px 71px 86px 71px;
+    max-width: 100vw;
+}
+
+.footer-social-media {
+    grid-area: footer-social-media;
+    justify-content: space-between;
+    margin-top: 82px;
+}
+
+.footer-social-media img {
+    /* gap: 165px; */
+    margin-right: 60px;
+    justify-content: space-between;
+}
+
+.footer-links {
+    grid-area: footer-social-media;
+}
+
+.footer-downloads {
+    text-align: center;
+    justify-self: right;
+}
+
+.footer-downloads img {
+    padding-left: 48px;
+}
+
+a {
+    color: #FFFFFF;
+    text-decoration: none;
+}
