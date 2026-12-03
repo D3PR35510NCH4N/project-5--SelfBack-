@@ -89,7 +89,7 @@ ul li a:hover {
 
 .hero{
     grid-area: hero;
-    background-color: #d6a0a0;
+    background-color: #F0F0F0;
     color: #2B2B2B;
     margin-top: -35px;
 }
@@ -98,7 +98,6 @@ ul li a:hover {
     object-fit: cover;
     min-height: auto;
     min-width: 100%;
-    /* position: relative; */
 }
 
 .overlay img{
