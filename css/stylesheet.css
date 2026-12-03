@@ -93,6 +93,7 @@ ul li a:hover {
     color: #2B2B2B;
     margin-top: -35px;
 }
+
 .hero .hero-img{
     object-fit: cover;
     min-height: auto;
@@ -116,7 +117,7 @@ ul li a:hover {
     height: 385px;
     width: 45%;
     opacity: 70%;
-    justify-self: right;
+    justify-items: right;
 }
 .text-hero{
     position: absolute;
