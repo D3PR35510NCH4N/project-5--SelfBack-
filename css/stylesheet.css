@@ -334,17 +334,53 @@ border-radius: 5px;
 
 
 .container-grid-get-selfback {
-  display: grid;
-  grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
-  
+  display: flex;
+  flex-direction: column;
   padding: 0px;
   margin:3em;
 }
 
 .how-to-get-selfback h2{
-
+    margin-top: 5em;
     text-align: center;
 }
+
+.get-selfback-container{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    justify-content: space-evenly;
+}
+
+.steps-guide{
+    display: flex;
+    flex-direction: row;
+    gap: 3em;
+}
+
+.steps-guide h4{
+    text-align: left;
+}
+
+.steps-guide p{
+    text-align: left;
+    width: 12em;
+    margin-top: -1em;
+}
+
+.doctor-img{
+    width: 200px;
+}
+
+.steps-guide-text{
+    display: flex;
+    flex-direction: column;
+}
+
+
+
+/*
 .container-grid-get-selfback div {
   
   padding: 0px;
@@ -361,14 +397,9 @@ border-radius: 5px;
    
 }
 
-.step-1-text h4{
-    text-align: left;
-}
 
-.step-1-text p{
-    text-align: left;
-    font-size: 15 px;
-}
+
+
 
 
 .img-2 img{
@@ -404,7 +435,7 @@ border-radius: 5px;
 .step-3-text p{
     text-align: left;
     font-size: 15 px;
-}
+} */
 
 
 
