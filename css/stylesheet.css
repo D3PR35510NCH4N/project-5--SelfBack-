@@ -261,16 +261,43 @@ border-radius: 5px;
 .what-you-get h2{
 text-align: center;
 
+
 }
+.container-what-you-get h6{
+    text-align: center;
+    margin-bottom: 0;
+    
+}
+
 .what-you-get p{
     text-align: center;
 margin-left: 10em;
 margin-right: 10em;
 }
+.what-you-get h5{
+position: relative;
+    text-align: left;
+margin-left: 13%;
+    margin-top: -80px;
+font-size: 12px;
+}
 
+.what-you-get-text p{
+    text-align: left;
+    font-size: 10px;
+    margin-left: 0px;
+}
+
+
+
+.what-you-get-img{
+
+    margin-left: 1em;
+}
 
 .container-what-you-get {
   display: flex;
+ flex: 1;
  
 }
 
@@ -282,20 +309,247 @@ margin-right: 10em;
   font-size: 24px;
 }
 .container-what-you-get img{
+    position: relative;
     width: 100%;
     height: auto;
     margin-top: 0;
     margin-bottom: 0;
     padding: 0;
 }
-.container-what-you-get h6{
+
+
+
+/* how to get section */
+
+
+.container-grid-get-selfback {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr 1fr;
+  
+  padding: 0px;
+  margin:3em;
+}
+
+.how-to-get-selfback h2{
+
     text-align: center;
-    margin-bottom: 0;
+}
+.container-grid-get-selfback div {
+  
+  padding: 0px;
+ 
+  text-align: center;
+  margin: 0;
+}
+
+.img-1 img{
+    height: 11em;
+    width: auto;
+    margin-right:0;
+    margin-left:2em;
+   
+}
+
+.step-1-text h4{
+    text-align: left;
+}
+
+.step-1-text p{
+    text-align: left;
+    font-size: 15 px;
+}
+
+
+.img-2 img{
+    height: 11em;
+    width: auto;
+    margin-right:0;
+    margin-left:2em;
+   
+}
+
+.step-2-text h4{
+    text-align: left;
+}
+
+.step-2-text p{
+    text-align: left;
+    font-size: 15 px;
+}
+
+
+.img-3 img{
+    height: 11em;
+    width: auto;
+    margin-right:0;
+    margin-left:2em;
+   
+}
+
+.step-3-text h4{
+    text-align: left;
+}
+
+.step-3-text p{
+    text-align: left;
+    font-size: 15 px;
+}
+
+
+.container-what-you-get {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  background-color: dodgerblue;
+  /* padding: 10px; */
+  gap: 5em;
+}
+.container-what-you-get div {
+  background-color: #f1f1f1;
+  border: 1px solid #f1f1f1;
+
+  /* padding: 10px; */
+
+  text-align: center;
+}
+.what-you-get-img{
+    position: relative;
+   
+}
+
+.training img{
+    position: absolute;
+       height: 7em;
+    width: 70%;
+    margin: 0;
+  
+    padding: 0;
+      padding-right: -5em;
+}
+
+.training{
+    position: relative;
+  text-align: center;
+  padding: 0;
+  margin:0;
+  width: 110%;
+}
+
+.training-text-1{
+    margin: 0;
+    padding:0;
+    width: auto;
+
+}
+
+.training-text-1 h4{
+  font-size: 15px;
+  margin-top: 3em;
+  margin-bottom:1em;
+  margin-left: -2em;
+  padding: 0em;
+  text-align: left;
+ 
+}
+.training-text-1 p{
+  font-size: 15px;
+  padding: 1em;
+  margin: 0; 
+  margin-top: -1em;
+   margin-left: -3em;
+  text-align: left;
 }
 
 
 
 
+.activities img{
+     position: absolute;
+       height: 7em;
+    /* width: auto; */
+     width: 75%;
+    margin: 0;
+    padding: 0;
+    padding-right: -5em;
+}
+
+.activities{
+     position: relative;
+  text-align: center;
+  padding: 0;
+  margin:0;
+  width: 110%;
+}
+.activities-text-2{
+     margin: 0;
+    padding:0;
+    width: auto;
+
+}
+.activities-text-2 h4{
+ font-size: 15px;
+  margin-top: 3em;
+  margin-bottom:1em;
+  margin-left: -2em;
+  padding: 0em;
+  text-align: left;
+}
+.activities-text-2 p{
+    font-size: 15px;
+  padding: 1em;
+  margin: 0; 
+  margin-top: -1em;
+    margin-left: -3em;
+  text-align: left;
+}
+
+/* problem is that i have a box and i dont know why */
+
+.tools img{
+ position: absolute;
+       height: 7em;
+    /* width: auto; */
+     width: 70%;
+    margin: 0;
+    padding: 0;
+    /* padding-right: -5em; */
+    z-index: 99;
+
+}
+
+
+.tools{
+      position: relative;
+  text-align: center;
+  padding: -10em;
+  margin: 0;
+  width: 110%;
+}
+
+
+.tools-text-3{
+      position: relative;
+  text-align: center;
+  padding: 0;
+  margin:0;
+  width: 60%;
+}
+.tools-text-3 h4{
+font-size: 15px;
+  margin-top: 3em;
+  margin-bottom:1em;
+  margin-left: -2em;
+  padding: 0em;
+  text-align: left;
+}
+
+.tools-text-3 p{
+     font-size: 15px;
+  padding: 1em;
+  margin: 0; 
+  margin-top: -1em;
+    margin-left: -3em;
+  text-align: left;
+}
 
 
 
