@@ -38,7 +38,7 @@ body{
     ;
 
     grid-template-columns: 1fr;
-    grid-template-rows: 1fr;
+    grid-template-rows: 3fr;
     gap: 0px;
 
     background-color: #FFFFFF;
@@ -50,7 +50,7 @@ body{
     grid-area: header;
     background-color: #d9d9d9;
     color: #2B2B2B;
-    /* min-height: max-content; */
+    height: 60px;
     font-family: 'roboto';
 }
 
@@ -60,6 +60,7 @@ body{
     float: left;
     margin-left: 15px;
     margin-top: 5px;
+   
 }
 
 ul {
@@ -259,10 +260,9 @@ border-radius: 5px;
     background-color: #f1f1f1;
 }
 
-
 .what-you-get h2{
-text-align: center;
-
+    text-align: center;
+}
 
 .what-you-get p{
     text-align: center;
@@ -334,15 +334,10 @@ text-align: center;
 
 
 /* 
-.what-you-get p{
-    text-align: center;
-margin-left: 10em;
-margin-right: 10em;
-}
 .what-you-get h5{
-position: relative;
+    position: relative;
     text-align: left;
-margin-left: 13%;
+    margin-left: 13%;
     margin-top: -80px;
     font-size: 12px;
 } */
@@ -354,12 +349,6 @@ margin-left: 13%;
 }
 
 
-
-.what-you-get-img{
-
-    margin-left: 1em;
-}
-
 .container-what-you-get {
   display: flex;
   flex-direction: row;
@@ -367,11 +356,12 @@ margin-left: 13%;
 }
 
 .container-what-you-get div {
-
   margin-left: 2em;
   margin-right: 2em;
   padding: 0em;
   font-size: 24px;
+  background-color: #f1f1f1;
+  border: 1px solid #f1f1f1;
 } */
 
 /* .container-what-you-get-img{
@@ -504,181 +494,13 @@ margin-left: 13%;
 }
 
 
-.container-what-you-get {
-  display: grid;
-  grid-template-columns: 1fr 1fr 1fr 1fr;
-  background-color: dodgerblue;
-  /* padding: 10px; */
-  gap: 5em;
-}
-.container-what-you-get div {
-  background-color: #f1f1f1;
-  border: 1px solid #f1f1f1;
-
-  /* padding: 10px; */
-
-  text-align: center;
-}
-.what-you-get-img{
-    position: relative;
-   
-}
-
-.training img{
-    position: absolute;
-       height: 7em;
-    width: 70%;
-    margin: 0;
-  
-    padding: 0;
-      padding-right: -5em;
-}
-
-.training{
-    position: relative;
-  text-align: center;
-  padding: 0;
-  margin:0;
-  width: 110%;
-}
-
-.training-text-1{
-    margin: 0;
-    padding:0;
-    width: auto;
-
-}
-
-.training-text-1 h4{
-  font-size: 15px;
-  margin-top: 3em;
-  margin-bottom:1em;
-  margin-left: -2em;
-  padding: 0em;
-  text-align: left;
- 
-}
-.training-text-1 p{
-  font-size: 15px;
-  padding: 1em;
-  margin: 0; 
-  margin-top: -1em;
-   margin-left: -3em;
-  text-align: left;
-}
-
-
-
-
-.activities img{
-     position: absolute;
-       height: 7em;
-    /* width: auto; */
-     width: 75%;
-    margin: 0;
-    padding: 0;
-    padding-right: -5em;
-}
-
-.activities{
-     position: relative;
-  text-align: center;
-  padding: 0;
-  margin:0;
-  width: 110%;
-}
-.activities-text-2{
-     margin: 0;
-    padding:0;
-    width: auto;
-
-}
-.activities-text-2 h4{
- font-size: 15px;
-  margin-top: 3em;
-  margin-bottom:1em;
-  margin-left: -2em;
-  padding: 0em;
-  text-align: left;
-}
-.activities-text-2 p{
-    font-size: 15px;
-  padding: 1em;
-  margin: 0; 
-  margin-top: -1em;
-    margin-left: -3em;
-  text-align: left;
-}
-
-/* problem is that i have a box and i dont know why */
-
-.tools img{
- position: absolute;
-       height: 7em;
-    /* width: auto; */
-     width: 70%;
-    margin: 0;
-    padding: 0;
-    /* padding-right: -5em; */
-    z-index: 99;
-
-}
-
-
-.tools{
-      position: relative;
-  text-align: center;
-  padding: -10em;
-  margin: 0;
-  width: 110%;
-}
-
-
-.tools-text-3{
-      position: relative;
-  text-align: center;
-  padding: 0;
-  margin:0;
-  width: 60%;
-}
-.tools-text-3 h4{
-font-size: 15px;
-  margin-top: 3em;
-  margin-bottom:1em;
-  margin-left: -2em;
-  padding: 0em;
-  text-align: left;
-}
-
-.tools-text-3 p{
-     font-size: 15px;
-  padding: 1em;
-  margin: 0; 
-  margin-top: -1em;
-    margin-left: -3em;
-  text-align: left;
-}
-
-
-
-
-
-
-
-
-
 
 
 .footer{
     grid-area: footer;
     background-color: #333C59;
     color: #FFFFFF;
-    
-}
 
-.footer a {
-    color: #FFFFFF;
-    text-decoration: none;
 }
 
 
@@ -692,7 +514,6 @@ font-size: 15px;
     
     padding: 97px 71px 86px 71px;
     max-width: 100vw;
-    
 }
 
 .footer-social-media {
@@ -722,30 +543,8 @@ font-size: 15px;
     padding-left: 48px;
 }
 
-
-
-
-
-
-
-
-
-
-/* media quiry */
-@media only screen and (min-width: 1080px) {
-    body {
-        margin: 0%;
-        height: 100%;
-        display: grid;
-        grid-template-areas:
-        "header"
-        "hero"
-        "main"
-        "footer"
-        ;
-
-        grid-template-columns: 1fr;
-        grid-template-rows: 1fr;
-        gap: 0px;
-    }
+a {
+    color: #FFFFFF;
+    text-decoration: none;
 }
+
