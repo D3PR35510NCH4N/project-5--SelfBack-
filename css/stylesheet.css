@@ -11,17 +11,22 @@
 
 h1{
     font-family: 'roboto';
-    font-size: 53.75px;
+    font-size: 48.75px;
 }
 
 h2{
     font-family: 'roboto';
-    font-size: 32px;
+    font-size: 27px;
+}
+
+h4{
+    font-family: 'roboto';
+    font-size: 15px;
 }
 
 p{
     font-family: 'open-sans';
-    font-size: 18px;
+    font-size: 15px;
 }
 
 body{
@@ -284,12 +289,12 @@ border-radius: 5px;
 .container-info{
     display: flex;
     flex-direction: column;
-    width: 320px;
+    width: 290px;
    
 }
 
 .container-info-img{
-    width: 320px;
+    width: 290px;
 }
 
 .info-text{
@@ -298,7 +303,6 @@ border-radius: 5px;
 }
 
 .info-text h4{
-  font-size: 15px;
   margin-top: -8.5em;
   margin-left: 1.3em;
   padding: -7em;
@@ -306,7 +310,6 @@ border-radius: 5px;
  
 }
 .info-text p{
-  font-size: 15px;
   margin-left: 1.3em;
   text-align: left;
   width: 280px;
@@ -543,8 +546,30 @@ border-radius: 5px;
     padding-left: 48px;
 }
 
-a {
-    color: #FFFFFF;
-    text-decoration: none;
-}
 
+
+
+
+
+
+
+
+/* 
+media quiry
+@media only screen and (min-width: 1080px) {
+    body {
+        margin: 0%;
+        height: 100%;
+        display: grid;
+        grid-template-areas:
+        "header"
+        "hero"
+        "main"
+        "footer"
+        ;
+
+        grid-template-columns: 1fr;
+        grid-template-rows: 1fr;
+        gap: 0px;
+    }
+} */
