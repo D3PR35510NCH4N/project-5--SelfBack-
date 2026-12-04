@@ -1,10 +1,10 @@
 @font-face {
     font-family: 'open-sans';
-    src: url(font/OpenSans-VariableFont_wdth,wght.ttf);
+    src: url(/font/OpenSans-VariableFont_wdth\,wght.ttf);
 }
 @font-face {
     font-family: 'roboto';
-    src: url(font/Roboto-VariableFont_wdth,wght.ttf);
+    src: url(/font/Roboto-VariableFont_wdth\,wght.ttf);
 }
 
 
@@ -303,7 +303,7 @@ border-radius: 5px;
 }
 
 .info-text h4{
-  margin-top: -8.5em;
+  margin-top: -7.5em;
   margin-left: 1.3em;
   padding: -7em;
   text-align: left;
@@ -319,105 +319,15 @@ border-radius: 5px;
     display: flex;
     width: 250px;
     justify-self: center;
+    margin-top: 2em;
 }
 
 .container-stats-phone{
     display: flex;
     width: 250px;
     justify-self: center;
-    margin-top: 2em;
+    margin-top: 3em;
 }
-
-/* 
-.container-what-you-get h6{
-    text-align: center;
-    margin-bottom: 0;
-    
-} */
-
-
-/* 
-.what-you-get h5{
-    position: relative;
-    text-align: left;
-    margin-left: 13%;
-    margin-top: -80px;
-    font-size: 12px;
-} */
-
-/* .what-you-get-text p{
-    text-align: left;
-    font-size: 10px;
-    margin-left: 0px;
-}
-
-
-.container-what-you-get {
-  display: flex;
-  flex-direction: row;
- 
-}
-
-.container-what-you-get div {
-  margin-left: 2em;
-  margin-right: 2em;
-  padding: 0em;
-  font-size: 24px;
-  background-color: #f1f1f1;
-  border: 1px solid #f1f1f1;
-} */
-
-/* .container-what-you-get-img{
-    width: 100%;
-    height: auto;
-    margin-top: 0;
-    margin-bottom: 0;
-    padding: 0;
-} */
-
-
-/* .training img{
-    position: absolute;
-    height: 7em;
-    width: 95%;
-    margin-bottom: 5em;
-    padding: 0;
-    padding-right: -5em;
-} */
-
-/* .training{
-    position: relative;
-  text-align: center;
-  padding: 0;
-  margin:0;
-  width: 100%;
-}
-
-
-
-/* .training-text-1 img{
-    display: flex;
-    justify-self: left;
-    margin-top: 5%;
-    margin-left:-1em;
-    width: auto;
-    height: 250%;
-} */
-/* 
-.training-container{
-    display: flex;
-    flex-direction: column;
-} */
-
-/* .training-img{
-    display: flex;
-    justify-self: center;
-    width: auto;
-    height: auto;
-    margin-top: 0.74em;
-
-} */
-
 
 
 /* how to get section */
