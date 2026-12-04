@@ -398,11 +398,14 @@ font-size: 12px;
 
 
 .container-what-you-get {
-  display: grid;
-  grid-template-columns: 1fr 1fr 1fr 1fr;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+
+  /* grid-template-columns: 1fr 1fr 1fr 1fr; */
   background-color: dodgerblue;
   /* padding: 10px; */
-  gap: 5em;
+
 }
 .container-what-you-get div {
   background-color: #f1f1f1;
@@ -432,7 +435,7 @@ font-size: 12px;
   text-align: center;
   padding: 0;
   margin:0;
-  width: 110%;
+  width: 25%;
 }
 
 .training-text-1{
@@ -478,7 +481,7 @@ font-size: 12px;
   text-align: center;
   padding: 0;
   margin:0;
-  width: 110%;
+  width: 25%;
 }
 .activities-text-2{
      margin: 0;
@@ -523,7 +526,8 @@ font-size: 12px;
   text-align: center;
   padding: -10em;
   margin: 0;
-  width: 110%;
+  width: 25%;
+  
 }
 
 
@@ -551,6 +555,20 @@ font-size: 15px;
     margin-left: -3em;
   text-align: left;
 }
+
+
+
+
+
+/* kliniker siden specifikt */
+
+.video-and-effetcs{
+    display: flex;
+}
+
+
+
+
 
 
 
