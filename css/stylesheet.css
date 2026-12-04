@@ -87,7 +87,6 @@ ul li a:hover {
 }
 
 
-
 .hero{
     grid-area: hero;
     background-color: #F0F0F0;
@@ -95,76 +94,73 @@ ul li a:hover {
     margin-top: -35px;
 }
 
-.hero-img{
+.hero .hero-img{
     object-fit: cover;
     min-height: auto;
-    min-width: 100%;    
+    min-width: 100%;
 }
 
-.hero-content {
-   grid-template-areas: "content-left" "middle-buffer" "content-right"
-    ;
-    /* --- play with this until it works --- */
-    grid-template-columns: 1fr 1fr 1fr;
-    
-    /* --- add gap and other stuff --- */
-    object-fit: cover;
+.overlay img{
     position: absolute;
-    top: 10px;
+    top: 9px;
+    bottom: 0px;
+    height: 392px;
+    width: 45%;
+    opacity: 70%;
 }
 
-.hero-content-left {
-    grid-area: content-left;
+.overlay-right img{
+    position: absolute;
+    top: 9px;
+    bottom: 0px;
+    height: 385px;
+    width: 45%;
+    opacity: 70%;
+    justify-items: right;
 }
-
 .text-hero{
-    grid-area: content-left;
     position: absolute;
     top: 2em;
     margin: 3em;
-    max-width: 70%; 
+    max-width: 35%; 
+    justify-self: left;
 }
 
-.hero-content-right {
-    /* --- set up same white box but mirrored --- */
-    grid-area: content-right;
-    justify-self: right;
-}
+
+
 
 .text-hero-right{
-    grid-area: content-right;
     position: absolute;
-    top: 2em;
-    margin: 3em 3em 3em 7em;
-    max-width: 70%;
+    top: 9px;
+      margin: 3em;
+     width: 35%; 
+     justify-self: right;
 }
-
-
 
 .get-started{
     background-color: #2F80ED;
-    padding: 10px;
-    font-size: 15px;
-    display: block;
-    justify-self: left;
-    margin-top: 5em;
-    color:#FFFFFF;
-    border: none;
-    border-radius: 5px;
-    font-family: roboto;
+padding: 10px;
+font-size: 15px;
+display: block;
+justify-self: left;
+margin-top: 8em;;
+color:#FFFFFF;
+border: none;
+border-radius: 5px;
+font-family: roboto ;
 }
 
 .get-started-right{
     background-color: #2F80ED;
-    padding: 10px;
-    font-size: 15px;
-    display: block;
-    justify-self: right;
-    margin-top: 5em;
-    color:#FFFFFF;
-    border: none;
-    border-radius: 5px;
-    font-family: roboto;
+padding: 10px;
+font-size: 15px;
+display: block;
+justify-self: right;
+margin-top: 4em;;
+color:#FFFFFF;
+border: none;
+border-radius: 5px;
+font-family: roboto ;
 }
 
 .main{
@@ -476,7 +472,7 @@ border-radius: 5px;
     grid-template-areas:
     "footer-social-media footer-links footer-downloads"
     ;
-    grid-template-columns: 1fr 1fr 2fr;
+    grid-template-columns: 1fr 1fr 1fr;
     
     padding: 97px 71px 86px 71px;
     max-width: 100vw;
