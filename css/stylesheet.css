@@ -43,7 +43,7 @@ body{
     grid-area: header;
     background-color: #d9d9d9;
     color: #2B2B2B;
-    height: 45px;
+    height: 60px;
     font-family: 'roboto';
 }
 
@@ -256,13 +256,22 @@ border-radius: 5px;
     margin-right: 15em;
 }
 
-
+.what-you-get{
+    display: flex;
+    flex-direction: column;
+}
 
 .what-you-get h2{
-text-align: center;
-
-
+    text-align: center;
 }
+
+.container-what-you-get {
+    display: flex;
+    flex-direction: row;
+    /* flex-wrap: wrap; */
+}
+
+
 .container-what-you-get h6{
     text-align: center;
     margin-bottom: 0;
@@ -271,15 +280,16 @@ text-align: center;
 
 .what-you-get p{
     text-align: center;
-margin-left: 10em;
-margin-right: 10em;
+    margin-left: 10em;
+    margin-right: 10em;
 }
+
 .what-you-get h5{
-position: relative;
+    position: relative;
     text-align: left;
-margin-left: 13%;
+    margin-left: 13%;
     margin-top: -80px;
-font-size: 12px;
+    font-size: 12px;
 }
 
 .what-you-get-text p{
@@ -291,7 +301,6 @@ font-size: 12px;
 
 
 .what-you-get-img{
-
     margin-left: 1em;
 }
 
@@ -302,11 +311,12 @@ font-size: 12px;
 }
 
 .container-what-you-get div {
-
   margin-left: 2em;
   margin-right: 2em;
   padding: 0em;
   font-size: 24px;
+  background-color: #f1f1f1;
+  border: 1px solid #f1f1f1;
 }
 .container-what-you-get img{
     position: relative;
@@ -396,19 +406,6 @@ font-size: 12px;
 }
 
 
-.container-what-you-get {
-  display: grid;
-  grid-template-columns: 1fr 1fr 1fr 1fr;
-  background-color: dodgerblue;
-  /* padding: 10px; */
-  gap: 5em;
-}
-.container-what-you-get div {
-  background-color: #f1f1f1;
-  border: 1px solid #f1f1f1;
-
-  /* padding: 10px; */
-
   text-align: center;
 }
 .what-you-get-img{
@@ -418,12 +415,11 @@ font-size: 12px;
 
 .training img{
     position: absolute;
-       height: 7em;
-    width: 70%;
+    height: 7em;
+    width: 95%;
     margin: 0;
-  
     padding: 0;
-      padding-right: -5em;
+    padding-right: -5em;
 }
 
 .training{
@@ -431,13 +427,13 @@ font-size: 12px;
   text-align: center;
   padding: 0;
   margin:0;
-  width: 110%;
+  width: 100%;
 }
 
 .training-text-1{
     margin: 0;
     padding:0;
-    width: auto;
+    width: 80%;
 
 }
 
@@ -458,106 +454,6 @@ font-size: 12px;
    margin-left: -3em;
   text-align: left;
 }
-
-
-
-
-.activities img{
-     position: absolute;
-       height: 7em;
-    /* width: auto; */
-     width: 75%;
-    margin: 0;
-    padding: 0;
-    padding-right: -5em;
-}
-
-.activities{
-     position: relative;
-  text-align: center;
-  padding: 0;
-  margin:0;
-  width: 110%;
-}
-.activities-text-2{
-     margin: 0;
-    padding:0;
-    width: auto;
-
-}
-.activities-text-2 h4{
- font-size: 15px;
-  margin-top: 3em;
-  margin-bottom:1em;
-  margin-left: -2em;
-  padding: 0em;
-  text-align: left;
-}
-.activities-text-2 p{
-    font-size: 15px;
-  padding: 1em;
-  margin: 0; 
-  margin-top: -1em;
-    margin-left: -3em;
-  text-align: left;
-}
-
-/* problem is that i have a box and i dont know why */
-
-.tools img{
- position: absolute;
-       height: 7em;
-    /* width: auto; */
-     width: 70%;
-    margin: 0;
-    padding: 0;
-    /* padding-right: -5em; */
-    z-index: 99;
-
-}
-
-
-.tools{
-      position: relative;
-  text-align: center;
-  padding: -10em;
-  margin: 0;
-  width: 110%;
-}
-
-
-.tools-text-3{
-      position: relative;
-  text-align: center;
-  padding: 0;
-  margin:0;
-  width: 60%;
-}
-.tools-text-3 h4{
-font-size: 15px;
-  margin-top: 3em;
-  margin-bottom:1em;
-  margin-left: -2em;
-  padding: 0em;
-  text-align: left;
-}
-
-.tools-text-3 p{
-     font-size: 15px;
-  padding: 1em;
-  margin: 0; 
-  margin-top: -1em;
-    margin-left: -3em;
-  text-align: left;
-}
-
-
-
-
-
-
-
-
 
 
 
