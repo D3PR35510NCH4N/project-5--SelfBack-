@@ -333,15 +333,15 @@ border-radius: 5px;
 /* how to get section */
 
 
-.container-grid-get-selfback {
+.how-to-get-selfback {
   display: flex;
   flex-direction: column;
   padding: 0px;
-  margin:3em;
+  margin-top: 3em;
+  margin-bottom: 10em;
 }
 
 .how-to-get-selfback h2{
-    margin-top: 5em;
     text-align: center;
 }
 
@@ -356,7 +356,7 @@ border-radius: 5px;
 .steps-guide{
     display: flex;
     flex-direction: row;
-    gap: 3em;
+    gap: 2em;
 }
 
 .steps-guide h4{
@@ -369,15 +369,15 @@ border-radius: 5px;
     margin-top: -1em;
 }
 
-.doctor-img{
-    width: 200px;
+.step-img{
+    width: 250px;
+    height: fit-content;
 }
 
 .steps-guide-text{
     display: flex;
     flex-direction: column;
 }
-
 
 
 /*
