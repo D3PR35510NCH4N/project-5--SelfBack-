@@ -563,7 +563,29 @@ font-size: 15px;
 
 .video-and-effetcs{
     display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    text-align: center ;
+    gap: 5em;
+   
+    
+
 }
+
+.video{
+  width: 40% ;
+  margin-top: 3em; 
+}
+.effects{
+    width: 40%;
+margin-top: 5em;
+}
+.effects img{
+    float: right;
+    margin-right: 5em;
+}
+
 
 
 
