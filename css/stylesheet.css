@@ -139,16 +139,23 @@ body{
 
 @media screen and (max-width: 600px) {
   .header-nav.responsive {position: relative;}
+
   .header-nav.responsive .icon {
     position: absolute;
     right: 0;
     top: 0;
   }
-  .header-nav.responsive a {
+  .header-nav.responsive a:not(.icon) {
     float: none;
     display: block;
     text-align: left;
+    width: 100vw;
   }
+
+  .header-nav.responsive a:hover {
+  background-color: #2F80ED;
+  color: #FFFFFF;
+}
 }
 
 

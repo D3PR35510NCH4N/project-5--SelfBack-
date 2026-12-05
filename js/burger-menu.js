@@ -1,8 +1,8 @@
-function myFunction() {
-  var x = document.getElementById("myTopnav");
-  if (x.className === "topnav") {
+function burgermenuToggle() {
+  var x = document.getElementById("myHeadernav");
+  if (x.className === "header-nav") {
     x.className += " responsive";
   } else {
-    x.className = "topnav";
+    x.className = "header-nav";
   }
 }
