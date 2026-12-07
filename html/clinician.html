@@ -7,29 +7,34 @@
     <link rel="stylesheet" href="../css/stylesheet.css">
     <script src="../mobile.js" defer></script>
     <script src="../accordion.js" defer></script>
+    <script src="../js/burger-menu.js"></script>
     
     <title>SelfBack - Kliniker info</title>
 </head>
 <body>
+    <header>
     <header>
         <div class="header">
 
             <a href="index.html">
                 <img src="../images/logos/SelfBack-Logo-2024.svg" alt="SelfBack-forside-link">
             </a>
-            <ul>
-                <li ><a href="https://selfback.app/kontakt">Kontakt os</a></li> 
-                <li><a href="">Kliniker</a></li>
-                <li style="background-color: #2F80ED;"><a style="color:#FFFFFF;">Borger</a></li>
-                <li><a href="customer.html">Hjem</a></li>
-            </ul>
 
+            <div class="header-nav" id="myHeadernav">
+                <a href="index.html">Hjem</a>
+                <a href="customer.html">Borger</a> 
+                <a href="clinician.html" class="active">kliniker</a> 
+                <a href="https://selfback.app/kontakt">Kontakt os</a>
+                <a href="javascript:void(0);" class="icon" onclick="burgermenuToggle()">
+                    <b>&#9776;</b>
+                </a>
+            </div>
         </div>
     </header>
 
 
     <div class="main-content">
-        <div class="hero">
+        <!-- <div class="hero">
             <img class="hero-img" src="../images/hero-man.png" alt="">
 
             <div class="hero-content hero-content-right">
@@ -51,9 +56,8 @@
 
                     <button class="get-started-right" style="margin-top: 10px;">Kom i gang!</button>
                 </div>
-                
             </div>
-        </div>
+        </div> -->
 
         <div class="recognized">
             <img src="../images/logo-with-blue-star.png" alt="Selfback er anderkedt af lægemidelstyrelsen ">
@@ -303,8 +307,8 @@
                     </div>
                 </div>
                 <div class="footer-content-links">
-                    <a href=""><h3>Borger</h3></a>
-                    <a href=""><h3>Kliniker</h3></a>
+                    <a href="customer.html"><h3>Borger</h3></a>
+                    <a href="clinician.html"><h3>Kliniker</h3></a>
                     <a href="https://selfback.app/kontakt"><h3>Kontakt SelfBack</h3></a>
                     <a href="https://selfback.app/info"><h3>Mere inforation</h3></a>
                 </div>

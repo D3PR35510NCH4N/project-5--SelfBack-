@@ -613,74 +613,6 @@ border-radius: 5px;
 }
 
 
-@media screen and (max-width: 500px){
-    .get-selfback-container {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        gap: 3em;
-}
-.how-to-get-selfback h2{
-    text-align: left;
-    margin-left: 30%;
-    margin-right: 30%;
-}
-
-.container-what-you-get {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 3em;
-}
-
-.what-you-get h2{
-    text-align: left;
-    margin-left: 30%;
-    margin-right: 30%;
-}
-
-#what-you-get-text-mobile{
-    text-align: left;
-    margin-left: 30%;
-    margin-right: 30%;
-}
-
-.recognized h2{
-    text-align: left;
-    margin-left: 30%;
-    margin-right: 30%;
-}
-
-.recognized p{
-    text-align: left;
-    margin-left: 30%;
-    margin-right: 30%;
-}
-
-.carrusel_graph{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-   gap: 10em;
-}
-
-.carrusel h2{
-    text-align: left;
-}
-
-.carrusel p{
-    text-align: left;
-    margin-top: -1em;
-}
-
-.graph h2{
-    text-align: left;
-}
-
-.graph p{
-    text-align: left;
-}
-}
 
 /* accordion */
 
@@ -727,9 +659,9 @@ section{
    /* content: "\2212"; */
 }
 
-.active:after {
+/* .active:after {
  
-}
+} */
 
 
 
@@ -744,11 +676,11 @@ section{
 } 
 
 
-@media (max-width: 500px){
+/* @media (max-width: 500px){
     .faq-box {
         
     }
-}
+} */
 
 
 
@@ -759,7 +691,7 @@ section{
 
 
 /* media quiry */
-@media only screen and (max-width: 600px) {
+@media only screen and (max-width: 500px) {
     body {
         margin: 0%;
         height: 100%;
@@ -797,7 +729,7 @@ section{
         float: none;
         display: block;
         text-align: left;
-        width: 100vw;
+        width: 90vw;
     }
 
     .header-nav.responsive a:hover {
@@ -831,13 +763,80 @@ section{
 
 
 
+    .get-selfback-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 3em;
+    }
+
+    .how-to-get-selfback h2{
+        text-align: left;
+        margin-left: 30%;
+        margin-right: 30%;
+    }
+
+
+    
     .container-what-you-get {
-    display: flex;
-    flex-direction: column;
-    flex-wrap: nowrap;
-    justify-content: center;
-    justify-content: space-evenly;
-    margin-top: 20px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 3em;
+    }
+
+    .what-you-get h2{
+        text-align: left;
+        margin-left: 30%;
+        margin-right: 30%;
+    }
+
+    #what-you-get-text-mobile{
+        text-align: left;
+        margin-left: 30%;
+        margin-right: 30%;
+    }
+
+
+
+    .recognized h2{
+        text-align: left;
+        margin-left: 30%;
+        margin-right: 30%;
+    }
+
+    .recognized p{
+        text-align: left;
+        margin-left: 30%;
+        margin-right: 30%;
+    }
+
+
+
+    .carrusel_graph{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    gap: 10em;
+    }
+
+    .carrusel h2{
+        text-align: left;
+    }
+
+    .carrusel p{
+        text-align: left;
+        margin-top: -1em;
+    }
+
+
+
+    .graph h2{
+        text-align: left;
+    }
+
+    .graph p{
+        text-align: left;
     }
 
 
