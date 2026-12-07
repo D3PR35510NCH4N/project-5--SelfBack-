@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
     <link rel="stylesheet" href="../css/stylesheet.css">
+    <script src="../accordion.js" derfer></script>
     <script src="../js/burger-menu.js"></script>
     
     <title>SelfBack - Borger info</title>
@@ -14,7 +15,7 @@
         <div class="header">
 
             <a href="index.html">
-                <img src="../images/logos/SelfBack-Logo-2024.svg" alt="SelfBack-forside-link">
+                <img src=../images/logos/SelfBack-Logo-2024.svg"" alt="SelfBack-forside-link">
             </a>
             <!-- <ul>
                 <li ><a href="https://selfback.app/kontakt">Kontakt os</a></li> 
@@ -78,7 +79,7 @@
     <section class="what-you-get">
         <div class = "what-you-get-top">
             <h2>Det får du med SelfBack</h2>
-            <p>
+            <p id="what-you-get-text-mobile">
                 SelfBack er en træningsapp til voksne med uspecificerede lænderygsmerter. 
                 Patienten følger et træningsprogram specielt udregnet til dem i appen. 
                 Du kan gennem SelfBack følger op med patienten og finde informationen omkring deres 
@@ -135,69 +136,42 @@
         </div>
     </section>
 
-        <div  class="how-to-get-selfback">
 
-        <h2>Sådan får du SelfBack</h2>
+    <section2>
+        <div class="how-to-get-selfback">
+            <h2>Sådan får du SelfBack</h2>
 
-
-
-<div class="container-grid-get-selfback">
-
-  <div class="img-1">
- <img src="../images/docter-icon.jpg" alt="">
-  </div>
-  <div class="step-1-text">
-    <h4>Trin 1</h4>
-    <p>Find din klinik, og få appen på 
-recept</p>
-
-
-  </div>
-
-
-
-  <div>
-
-<div class="img-2">
-
-    <img src="../images/patient-step-two-mobile.png" alt="">
-</div>
-    <div class="step-2-text">
-        <!-- <h4>Trin 2</h4>
-        <p>Opret bruger og besvar spørgsmålene på appen</p> -->
-    </div>
-
- 
-  </div>
-
-  <div class="step-2-text">
-    <h4>Trin 2</h4>
-        <p>Opret bruger og besvar spørgsmålene på appen</p>
-    </div> 
-  
-
-
-
-
-   <div class="img-3">
-<img src="../images/patient-step-tree-mobile.png" alt="">
-   </div>  
-
-
-
-
-    <div class="step-3-text">
-        <h4>Trin 3</h4>
-        <p>Begynd din hverdag med daglige øvelser og sæt dig selv opnåelige mål</p>
-
-
-    </div>  
-
-</div>
-
-
-
-</div>
+            <div class="get-selfback-container">
+                <div class="steps-guide">
+                    <img class="step-img" src="../images/docter-icon.jpg" alt="">
+                    <div class="steps-guide-text">
+                        <h4>Trin 1</h4>
+                        <p>
+                            Kontakt din personlige læge og bestil en tid
+                        </p>
+                    </div>
+                </div>
+                <div class="steps-guide">
+                    <img class="step-img" src="../images/patient-step-two-mobile.png" alt="">
+                    <div class="steps-guide-text">
+                        <h4>Trin 2</h4>
+                        <p>
+                            Opret bruger og besvar spørgsmålene på appen
+                        </p>
+                    </div>
+                </div>
+                <div class="steps-guide">
+                    <img class="step-img" src="../images/patient-step-tree-mobile.png" alt="">
+                    <div class="steps-guide-text">
+                        <h4>Trin 3</h4>
+                        <p>
+                            Begynd din hverdag med daglige øvelser og sæt dig selv opnåelige mål
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section2>
 
 
 <section>
@@ -205,13 +179,44 @@ recept</p>
 <div class="listen-to-stories">
 
 
-
-
-
-
 </div>
 
 </section>
+
+
+ <h2 class="FAQ">Ofte stillede spørgsmål</h2>  
+<section>
+
+        <button class="accordian">Hvordan får jeg SelfBack på min mobil?</button>
+            <div class="panel">
+                 <p>Først downloader du appen fra enten Appstore eller Google-Play.</p>
+            </div>
+
+
+
+            
+        <button class="accordian">Hvilken læge tilbyder SelfBack?</button>
+            <div class="panel">
+                 <p>Alle læger i Danmark har muligheden for at tilbyde dig SelfBack </p>
+            </div>
+
+
+            
+        <button class="accordian">Hvordan kan jeg holde mig motiveret?</button>
+            <div class="panel">
+                 <p>...</p>
+            </div>
+
+
+
+            
+        <button class="accordian">Hvordan holder jeg styr på mit mål?</button>
+            <div class="panel">
+                 <p>SelfBack appen holder styr på dine mål for dig, så du roligt kan konsentrere dig om at upføre de øverlser du er blevet givet</p>
+            </div>
+
+
+
 
 
 
