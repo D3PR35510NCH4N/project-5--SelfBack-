@@ -577,7 +577,7 @@ border-radius: 5px;
 }
 
 
-@media (max-width: 500px){
+@media screen and (max-width: 500px){
     .get-selfback-container {
         display: flex;
         flex-direction: column;
