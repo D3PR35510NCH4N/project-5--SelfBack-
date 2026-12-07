@@ -708,11 +708,14 @@ section{
 } 
 
 
- @media screen and (min-width: 500px){
-  .accordian{
-    
-  }
- }
+@media (max-width: 500px){
+    .faq-box {
+        
+    }
+}
+
+
+
 
 
 
