@@ -447,7 +447,7 @@ section {
     padding: 0;
     border-radius: 50%;
     border: 2px solid #333C59;
-    background: #ffffff;
+    background: #f0f0f0;
     cursor: pointer;
     transition: background-color 0.2s ease;
 }
