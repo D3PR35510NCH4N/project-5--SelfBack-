@@ -181,10 +181,10 @@ body{
 .get-started{
     background-color: #2F80ED;
     padding: 10px;
-    font-size: 15px;
+    font-size: 18px;
     display: block;
     justify-self: left;
-    margin-top: 14em;
+    margin-top: 13em;
     color:#FFFFFF;
     border: none;
     border-radius: 5px;
@@ -733,6 +733,7 @@ section {
     color: #FFFFFF;
     text-decoration:none ;
 }
+
 /* --- Footer content --- */
 .footer-content {
     display: grid;
@@ -755,6 +756,7 @@ section {
     /* gap: 165px; */
     margin-right: 60px;
     justify-content: space-between;
+    
 }
 
 /* --- Footer page links --- */
