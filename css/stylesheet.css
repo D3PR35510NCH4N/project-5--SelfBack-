@@ -367,7 +367,14 @@ section {
     display: flex;
     width: 250px;
     justify-self: center;
-    margin-top: 2em;
+    margin-top: 3em;
+}
+
+.container-tool-phone{
+    display: flex;
+    width: 250px;
+    justify-self: center;
+    margin-top: 1.7em;
 }
 
 .container-stats-phone{
