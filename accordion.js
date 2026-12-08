@@ -1,3 +1,4 @@
+const loopstart = 0;
 let acc = [];
 acc = document.getElementsByClassName("accordian");
 let i;
@@ -16,7 +17,10 @@ for (i = 0; i < acc.length; i++) {
 }
 
 
-for (i = 0; i < acc.length; i++) {
+
+
+
+for (i = loopstart; i < acc.length; i++) {
   acc[i].addEventListener("click", function() {
     this.classList.toggle("active");
     let panel = this.nextElementSibling;

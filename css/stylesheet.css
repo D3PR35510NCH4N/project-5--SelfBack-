@@ -155,69 +155,28 @@ body{
 .hero-text {
   text-align: left;
   position: absolute;
-  width: 400px;
+  max-width: 400px;
   left: 3em;
   top: 0px;
   color: rgb(0, 0, 0);
 }
 
-
-
-
-
-
-
-/* .hero{
-    grid-area: hero;
-    background-color: #F0F0F0;
-    color: #2B2B2B; */
-    /* margin-top: -35px; */
-/* }
-
-.hero-img{
-    object-fit: cover;
-    min-height: auto;
-    min-width: 100%;     */
-/* }
-
-.hero-content {
-   grid-template-areas: "content-left" "middle-buffer" "content-right"
-    ; */
-    /* --- play with this until it works --- */
-    /* grid-template-columns: 1fr 1fr 1fr; */
-    
-    /* --- add gap and other stuff --- */
-    /* object-fit: cover;
-    position: absolute; */
-    /* top: 10px; */
-/* }
-
-.hero-content-left {
-    grid-area: content-left;
+.hero-text-left {
+  text-align: left;
+  position: absolute;
+  max-width: 450px;
+  right: 2em;
+  top: 0px;
+  color: rgb(0, 0, 0);
 }
 
-.text-hero{
-    grid-area: content-left;
-    position: absolute;
-    top: 2em;
-    margin: 3em;
-    max-width: 70%; 
+#borger-knap{
+    margin-top: 14em;
 }
 
-.hero-content-right { */
-    /* --- set up same white box but mirrored --- */
-    /* grid-area: content-right;
-    justify-self: right;
+#kliniker-knap{
+    margin-top: 15em;
 }
-
-.text-hero-right{
-    grid-area: content-right;
-    position: absolute;
-    top: 2em;
-    margin: 3em 3em 3em 7em;
-    max-width: 70%;
-} */
-
 
 
 .get-started{
@@ -226,7 +185,7 @@ body{
     font-size: 15px;
     display: block;
     justify-self: left;
-    margin-top: 5em;
+    margin-top: 12em;
     color:#FFFFFF;
     border: none;
     border-radius: 5px;
@@ -925,7 +884,7 @@ section{
 
 
 
-    .main-content img{
+    .main-content-img{
         height: 15em;
         width: auto;
         display: block;
@@ -1011,6 +970,60 @@ section{
         text-align: left;
     }
 
+    .hero-text {
+    text-align: left;
+    position: absolute;
+    max-width: 400px;
+    left: 1em;
+    top: 0px;
+    color: rgb(0, 0, 0);
+}
+
+    .hero-text p{
+        text-align: left;
+        font-size: 10px;
+        max-width: 150px;
+}
+
+    .hero-text h1{
+        font-size: 15px;
+        max-width: 150px;
+}
+
+
+.hero-text-left {
+  text-align: left;
+  position: absolute;
+  max-width: 400px;
+  right: 0px;
+  top: 0px;
+  color: rgb(0, 0, 0);
+}
+
+    .hero-text-left p{
+        text-align: left;
+        font-size: 10px;
+        max-width: 120px;
+}
+
+    .hero-text-left h1{
+        font-size: 15px;
+        max-width: 150px;
+}
+
+
+.get-started{
+    background-color: #2F80ED;
+    padding: 10px;
+    font-size: 15px;
+    display: block;
+    justify-self: left;
+    margin-top: 1em;
+    color:#FFFFFF;
+    border: none;
+    border-radius: 5px;
+    font-family: roboto;
+}
 
 
     .footer-content {
