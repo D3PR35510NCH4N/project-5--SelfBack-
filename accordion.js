@@ -1,12 +1,12 @@
-var acc = [];
+let acc = [];
 acc = document.getElementsByClassName("accordian");
-var i;
+let i;
 
 
 for (i = 0; i < acc.length; i++) {
   acc[i].addEventListener("click", function() {
     this.classList.toggle("active");
-    var panel = this.nextElementSibling;
+    let panel = this.nextElementSibling;
     if (panel.style.display === "block")  {
       panel.style.display = "none";
     } else {
@@ -16,14 +16,10 @@ for (i = 0; i < acc.length; i++) {
 }
 
 
-
-var acc = document.getElementsByClassName("accordian");
-var i;
-
 for (i = 0; i < acc.length; i++) {
   acc[i].addEventListener("click", function() {
     this.classList.toggle("active");
-    var panel = this.nextElementSibling;
+    let panel = this.nextElementSibling;
         if (panel.style.maxHeight) {
         panel.style.maxHeight = null && 0;
         } else {
