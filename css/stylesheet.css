@@ -53,7 +53,7 @@ body{
     grid-area: header;
     background-color: #d9d9d9;
     color: #2B2B2B;
-    height: 60px;
+    height: 5em;
     font-family: 'roboto';
 }
 
@@ -66,7 +66,7 @@ body{
    
 }
 
-ul {
+.header ul {
   list-style-type: none;
   margin: 0;
   padding: 0;
@@ -75,26 +75,60 @@ ul {
   color: #2B2B2B;
 }
 
-ul li {
+.header li {
   float: right;
 }
 
-ul li a {
+.header ul li a {
   display: block;
   color: #2B2B2B;
   text-align: center;
   padding: 14px 16px;
   text-decoration: none;
+  }
+  
+  
+  .header ul li a:hover {
+    background-color: #2F80ED;
+    color: #FFFFFF;
+    }
+    
+    
+    
+    
+.header-nav {
+    overflow: hidden;
+    background-color: #D9D9D9;
+    float: right;
+    
 }
 
+.header-nav a {
+    float: left;
+    display: block;
+    color: #2b2b2b;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    font-size: 17px;
+}
 
-
-
-
-ul li a:hover {
+.header-nav a:hover {
   background-color: #2F80ED;
   color: #FFFFFF;
 }
+
+.header-nav a.active {
+  background-color: #2F80ED;
+  color: #FFFFFF;
+}
+
+.header-nav .icon {
+  display: none;
+}
+
+
+
 
 
 
@@ -102,7 +136,7 @@ ul li a:hover {
     grid-area: hero;
     background-color: #F0F0F0;
     color: #2B2B2B;
-    margin-top: -35px;
+    /* margin-top: -35px; */
 }
 
 .hero-img{
@@ -120,7 +154,7 @@ ul li a:hover {
     /* --- add gap and other stuff --- */
     object-fit: cover;
     position: absolute;
-    top: 10px;
+    /* top: 10px; */
 }
 
 .hero-content-left {
@@ -228,7 +262,7 @@ section {
 }
 
 .doctor{
-     grid-area: doctor;
+    grid-area: doctor;
     background-color: #F0F0F0;
     padding: 25px;
     /* gap: 200px; */
@@ -237,7 +271,7 @@ section {
 
 /* customer side */
 .recognized img{
-     height: 7em;
+    height: 7em;
     width: auto;
    
     display: block;
@@ -290,7 +324,6 @@ section {
     display: flex;
     flex-direction: column;
     width: 290px;
-   
 }
 
 .container-info-img{
@@ -672,7 +705,10 @@ section {
     grid-area: footer;
     background-color: #333C59;
     color: #FFFFFF;
-
+}
+.footer a {
+    color: #FFFFFF;
+    text-decoration:none ;
 }
 /* --- Footer content --- */
 .footer-content {
@@ -714,74 +750,6 @@ section {
 }
 
 
-@media screen and (max-width: 500px){
-    .get-selfback-container {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        gap: 3em;
-}
-.how-to-get-selfback h2{
-    text-align: left;
-    margin-left: 30%;
-    margin-right: 30%;
-}
-
-.container-what-you-get {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 3em;
-}
-
-.what-you-get h2{
-    text-align: left;
-    margin-left: 30%;
-    margin-right: 30%;
-}
-
-#what-you-get-text-mobile{
-    text-align: left;
-    margin-left: 30%;
-    margin-right: 30%;
-}
-
-.recognized h2{
-    text-align: left;
-    margin-left: 30%;
-    margin-right: 30%;
-}
-
-.recognized p{
-    text-align: left;
-    margin-left: 30%;
-    margin-right: 30%;
-}
-
-.carrusel_graph{
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-   gap: 10em;
-}
-
-.carrusel h2{
-    text-align: left;
-}
-
-.carrusel p{
-    text-align: left;
-    margin-top: -1em;
-}
-
-.graph h2{
-    text-align: left;
-}
-
-.graph p{
-    text-align: left;
-}
-}
 
 /* accordion */
 
@@ -828,9 +796,9 @@ section{
    /* content: "\2212"; */
 }
 
-.active:after {
+/* .active:after {
  
-}
+} */
 
 
 
@@ -845,11 +813,11 @@ section{
 } 
 
 
-@media (max-width: 500px){
+/* @media (max-width: 500px){
     .faq-box {
         
     }
-}
+} */
 
 
 
@@ -858,9 +826,9 @@ section{
 
 
 
-/* 
-media quiry
-@media only screen and (min-width: 1080px) {
+
+/* media quiry */
+@media only screen and (max-width: 500px) {
     body {
         margin: 0%;
         height: 100%;
@@ -876,4 +844,152 @@ media quiry
         grid-template-rows: 1fr;
         gap: 0px;
     }
-} */
+
+
+
+  .header-nav a {display: none;}
+    .header-nav a.icon {
+        float: right;
+        display: block;
+    }
+
+    .header-nav.responsive {
+        position: relative;
+    }
+
+    .header-nav.responsive .icon {
+        position: absolute;
+        right: 0;
+        top: 0;
+    }
+    .header-nav.responsive a:not(.icon) {
+        float: none;
+        display: block;
+        text-align: left;
+        width: 90vw;
+    }
+
+    .header-nav.responsive a:hover {
+        background-color: #2F80ED;
+        color: #FFFFFF;
+    }
+
+    
+
+    .columns{
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-rows: 1fr;
+        grid-template-areas:
+        "patient"
+        "doctor"
+        ;
+        padding: 5em 2em;
+        gap: 50px;
+    }
+
+
+
+    .main-content img{
+        height: 15em;
+        width: auto;
+        display: block;
+        margin: auto;
+        margin-top: 2em;
+    }
+
+
+
+    .get-selfback-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 3em;
+    }
+
+    .how-to-get-selfback h2{
+        text-align: left;
+        margin-left: 30%;
+        margin-right: 30%;
+    }
+
+
+    
+    .container-what-you-get {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 3em;
+    }
+
+    .what-you-get h2{
+        text-align: left;
+        margin-left: 30%;
+        margin-right: 30%;
+    }
+
+    #what-you-get-text-mobile{
+        text-align: left;
+        margin-left: 30%;
+        margin-right: 30%;
+    }
+
+
+
+    .recognized h2{
+        text-align: left;
+        margin-left: 30%;
+        margin-right: 30%;
+    }
+
+    .recognized p{
+        text-align: left;
+        margin-left: 30%;
+        margin-right: 30%;
+    }
+
+
+
+    .carrusel_graph{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    gap: 10em;
+    }
+
+    .carrusel h2{
+        text-align: left;
+    }
+
+    .carrusel p{
+        text-align: left;
+        margin-top: -1em;
+    }
+
+
+
+    .graph h2{
+        text-align: left;
+    }
+
+    .graph p{
+        text-align: left;
+    }
+
+
+
+    .footer-content {
+        display: grid;
+        grid-template-areas:
+        "footer-social-media"
+        "footer-links"
+        "footer-downloads"
+        ;
+        grid-template-columns: 1fr;
+        grid-template-rows: 1fr 1fr 2fr;
+        
+        padding: 6.1em 4.4em 5.4em 4.4em;
+        max-width: 100vw;
+        gap: 3.1em;
+    }
+}
