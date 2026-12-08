@@ -7,6 +7,12 @@
     src: url(../font/Roboto-VariableFont_wdth\,wght.ttf);
 }
 
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
 h1{
     font-family: 'roboto';
     font-size: 48.75px;
@@ -394,9 +400,9 @@ section {
     will-change: transform;
 }
 
-/* the cards, shows 2 side-by-side on desktop */
+/* the cards, shows 2 cards side-by-side on desktop */
 .card-item {
-    flex: 0 0 calc((100% - 152px) / 2);
+    flex: 0 0 calc((100% - 28px) / 2);
     background: #ffffff;
     padding: 24px;
     border-radius: 10px;
@@ -410,7 +416,6 @@ section {
 }
 
 .card-body {
-    box-sizing: border-box;
     display: flex;
     flex-direction: row;
     align-items: flex-start;
@@ -434,6 +439,9 @@ section {
 
 .card-description {
     margin: 0 0 14px 0;
+    font-family: 'Open Sans', sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
 }
 
 /* i dont think this is super necessary unless we add much more text but we'll see */
@@ -474,7 +482,7 @@ section {
     padding: 0;
     border-radius: 50%;
     border: 2px solid #333C59;
-    background: #f0f0f0;
+    background: #ffffff;
     cursor: pointer;
     transition: background-color 0.2s ease;
 }
@@ -487,7 +495,7 @@ section {
 /* shows only 1 card on phone */
 @media (max-width: 500px) {
     .card-item {
-        flex: 0 0 50%;
+        flex: 0 0 100%;
     }
 
     .card-body {
@@ -496,9 +504,15 @@ section {
     }
 
     .card-image {
-        width: 50%;
-        max-width: 50%;
+        width: 100%;
+        max-width: 100%;
         height: 220px;
+    }
+
+    .carousel-container {
+        justify-content: center;
+        padding-left: 250px;
+        padding-right: 250px;
     }
 }
 
