@@ -511,8 +511,10 @@ section {
 
     .carousel-container {
         justify-content: center;
-        padding-left: 250px;
-        padding-right: 250px;
+    }
+
+    .listen-to-stories {
+        max-width: 500px;
     }
 }
 
