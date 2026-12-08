@@ -127,35 +127,70 @@ body{
   display: none;
 }
 
-
-
-
-
-
 .hero{
+    position: relative;
+    width: 100%;
+    height: auto;
+}
+
+.hero-img{
+  width: 100%;
+  height: auto;
+}
+
+.hero-overlay{
+    position: absolute;
+    left: 0px;
+    width: 40%;
+    height: auto;
+}
+
+.hero-overlay-left{
+    position: absolute;
+    right: 0px;
+    width: 40%;
+    height: auto;
+}
+
+.hero-text {
+  text-align: left;
+  position: absolute;
+  width: 400px;
+  left: 3em;
+  top: 0px;
+  color: rgb(0, 0, 0);
+}
+
+
+
+
+
+
+
+/* .hero{
     grid-area: hero;
     background-color: #F0F0F0;
-    color: #2B2B2B;
+    color: #2B2B2B; */
     /* margin-top: -35px; */
-}
+/* }
 
 .hero-img{
     object-fit: cover;
     min-height: auto;
-    min-width: 100%;    
-}
+    min-width: 100%;     */
+/* }
 
 .hero-content {
    grid-template-areas: "content-left" "middle-buffer" "content-right"
-    ;
+    ; */
     /* --- play with this until it works --- */
-    grid-template-columns: 1fr 1fr 1fr;
+    /* grid-template-columns: 1fr 1fr 1fr; */
     
     /* --- add gap and other stuff --- */
-    object-fit: cover;
-    position: absolute;
+    /* object-fit: cover;
+    position: absolute; */
     /* top: 10px; */
-}
+/* }
 
 .hero-content-left {
     grid-area: content-left;
@@ -169,9 +204,9 @@ body{
     max-width: 70%; 
 }
 
-.hero-content-right {
+.hero-content-right { */
     /* --- set up same white box but mirrored --- */
-    grid-area: content-right;
+    /* grid-area: content-right;
     justify-self: right;
 }
 
@@ -181,7 +216,7 @@ body{
     top: 2em;
     margin: 3em 3em 3em 7em;
     max-width: 70%;
-}
+} */
 
 
 
@@ -241,7 +276,7 @@ section {
     padding: 2em;
 }
 
-.main-content img{
+.main-content-img{
     height: 20em;
     width: auto;
     display: block;
