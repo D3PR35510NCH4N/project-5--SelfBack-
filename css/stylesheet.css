@@ -176,13 +176,6 @@ body{
   color: rgb(0, 0, 0);
 }
 
-#borger-knap{
-    margin-top: 14em;
-}
-
-#kliniker-knap{
-    margin-top: 14em;
-}
 
 
 .get-started{
@@ -191,7 +184,20 @@ body{
     font-size: 15px;
     display: block;
     justify-self: left;
-    margin-top: 12em;
+    margin-top: 14em;
+    color:#FFFFFF;
+    border: none;
+    border-radius: 5px;
+    font-family: roboto;
+}
+
+.get-started-forside{
+    background-color: #2F80ED;
+    padding: 10px;
+    font-size: 15px;
+    display: block;
+    margin-top: 14em;
+    justify-self: left;
     color:#FFFFFF;
     border: none;
     border-radius: 5px;
@@ -270,7 +276,7 @@ section {
 
 
 /* customer side */
-.recognized img{
+.recommendation img{
     height: 7em;
     width: auto;
    
@@ -279,11 +285,11 @@ section {
     margin-top: 2em;
 }
 
-.recognized h2{
+.recommendation h2{
     text-align: center;
 }
 
-.recognized p{
+.recommendation p{
     text-align: center;
     margin-bottom: 4em;
     margin-left: 15em;
@@ -570,31 +576,31 @@ section {
     flex-direction: column;
 }
 
-/* Carrusel and graph setup */
-.carrusel_graph{
+/* Slideshow and graph setup */
+.slideshow_graph{
     display: flex;
     flex-direction: row;
     justify-content: center;
    justify-content: space-evenly;
 }
 
-/* Carrusel Kliniker*/
+/* slideshow Kliniker*/
 
-.carrusel{
+.slideshow{
     display: flex;
     flex-direction: column;
 }
 
-.carrusel h2{
+.slideshow h2{
     text-align: center;
 }
 
-.carrusel p{
+.slideshow p{
     text-align: center;
     margin-top: -1em;
 }
 
-/* Carrusel container */
+/* Slideshow container */
 .slideshow-container {
   max-width: 1000px;
   height: 2292;
@@ -823,20 +829,6 @@ section{
 } 
 
 
-/* @media (max-width: 500px){
-    .faq-box {
-        
-    }
-} */
-
-
-
-
-
-
-
-
-
 /* media quiry */
 @media only screen and (max-width: 500px) {
     body {
@@ -854,7 +846,6 @@ section{
         grid-template-rows: 1fr;
         gap: 0px;
     }
-
 
 
   .header-nav a {display: none;}
@@ -946,13 +937,13 @@ section{
 
 
 
-    .recognized h2{
+    .recommendation h2{
         text-align: left;
         margin-left: 30%;
         margin-right: 30%;
     }
 
-    .recognized p{
+    .recommendation p{
         text-align: left;
         margin-left: 30%;
         margin-right: 30%;
@@ -960,18 +951,18 @@ section{
 
 
 
-    .carrusel_graph{
+    .slideshow_graph{
         display: flex;
         flex-direction: column;
         align-items: center;
     gap: 10em;
     }
 
-    .carrusel h2{
+    .slideshow h2{
         text-align: left;
     }
 
-    .carrusel p{
+    .slideshow p{
         text-align: left;
         margin-top: -1em;
     }
@@ -999,6 +990,7 @@ section{
         text-align: left;
         font-size: 10px;
         max-width: 150px;
+
 }
 
     .hero-text h1{
@@ -1006,12 +998,17 @@ section{
         max-width: 150px;
 }
 
+.hero-img{
+  width: 100%;
+  height: auto;
+}
+
 
 .hero-text-left {
   text-align: left;
   position: absolute;
-  max-width: 400px;
-  right: 0px;
+  max-width: 500px;
+  right: 20px;
   top: 0px;
   color: rgb(0, 0, 0);
 }
@@ -1027,6 +1024,19 @@ section{
         max-width: 150px;
 }
 
+.get-started-forside{
+    background-color: #2F80ED;
+    padding: 10px;
+    font-size: 15px;
+    display: block;
+    margin-top: 0em;
+    justify-self: left;
+    color:#FFFFFF;
+    border: none;
+    border-radius: 5px;
+    font-family: roboto;
+}
+
 
 .get-started{
     background-color: #2F80ED;
@@ -1034,13 +1044,16 @@ section{
     font-size: 15px;
     display: block;
     justify-self: left;
-    margin-top: 1em;
+    margin-top: 0em;
     color:#FFFFFF;
     border: none;
     border-radius: 5px;
     font-family: roboto;
 }
 
+.hero-text-hide{
+    display: none;
+}
 
     .footer-content {
         display: grid;
