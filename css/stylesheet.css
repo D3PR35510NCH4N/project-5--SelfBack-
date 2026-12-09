@@ -877,6 +877,7 @@ section{
         display: block;
         text-align: left;
         width: 90vw;
+        text-decoration: underline;
     }
 
     .header-nav.responsive a:hover {
